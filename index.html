@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WooCommerce storefront recovery drill</title>
+  <meta name="description" content="A checked fictional WooCommerce exercise in selective catalog and media recovery.">
+  <link rel="stylesheet" href="report.css">
+  <script defer src="evidence/run.js"></script>
+  <script defer src="report.js"></script>
+</head>
+<body>
+  <header class="mast"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span>Storefront recovery drill</span><span class="mast-note">Local WooCommerce · Fictional catalog</span></header>
+  <main>
+    <section class="intro" aria-labelledby="hero">
+      <div>
+        <h1 id="hero">Storefront recovery</h1>
+        <p>Correct a bulk catalog error while preserving the orders it received.</p>
+      </div>
+      <div class="checks" aria-label="Verified outcome">
+        <div><strong id="variations">—</strong><span>variations verified</span></div>
+        <div><strong id="orders">—</strong><span>orders preserved</span></div>
+      </div>
+    </section>
+    <section class="presentation" aria-labelledby="snapshot-heading">
+      <div class="presentation-head">
+        <div><h2 id="snapshot-heading">Fjord Table Lamp</h2><p>Moss finish · Desk height · Same product and image filename throughout</p></div>
+        <div class="selectors">
+          <fieldset><legend>Theme</legend>
+            <label><input type="radio" name="theme" value="stillform" checked><span>Stillform</span></label>
+            <label><input type="radio" name="theme" value="atelier"><span>Atelier</span></label>
+          </fieldset>
+          <fieldset><legend>Viewport</legend>
+            <label><input type="radio" name="viewport" value="desktop" checked><span>Desktop</span></label>
+            <label><input type="radio" name="viewport" value="mobile"><span>Mobile</span></label>
+          </fieldset>
+        </div>
+      </div>
+      <div class="stages">
+        <article class="stage" data-stage="before">
+          <header><h3>Before</h3></header>
+          <a class="photo"><img width="940" height="720" alt="Verified storefront before the bulk update"></a>
+          <div class="stage-copy"><div><strong class="price"></strong><span class="stock"></span><span class="rate"></span></div>
+            <p>Correct lamp photo and base tax rate.</p></div>
+        </article>
+        <article class="stage broken" data-stage="broken">
+          <header><h3>Bulk error</h3></header>
+          <a class="photo"><img width="940" height="720" alt="Verified storefront showing a terracotta vase in the lamp listing"></a>
+          <div class="stage-copy"><div><strong class="price"></strong><span class="stock"></span><span class="rate"></span></div>
+            <p>Vase photo under the lamp filename. Price and tax also changed.</p></div>
+        </article>
+        <article class="stage restored" data-stage="restored">
+          <header><h3>Recovered</h3></header>
+          <a class="photo"><img width="940" height="720" alt="Verified storefront after the lamp photo was restored"></a>
+          <div class="stage-copy"><div><strong class="price"></strong><span class="stock"></span><span class="rate"></span></div>
+            <p>Correct price and photo. Stock still reflects the completed sale.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="journal" aria-label="Recovered catalog and order checks">
+      <div><strong id="changed">—</strong><span>incorrect variation rows repaired</span></div>
+      <div><strong id="interrupted">—</strong><span>staged edits rolled back after interruption</span></div>
+      <div><strong id="gross">—</strong><span>stored order totals preserved across recovery</span></div>
+    </section>
+    <details class="detail">
+      <summary>Inspect native order records</summary>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Order</th><th>Native ID</th><th>SKU</th><th>Quantity</th><th>Status</th><th>Total</th></tr></thead>
+        <tbody id="sales"></tbody>
+      </table></div>
+      <p>Two separate order requests committed while catalog transactions were open. The affected lamp sale retained its original recorded charge.</p>
+    </details>
+    <footer>Replay verified as a no-op for catalog, photos and order identity.</footer>
+  </main>
+</body>
+</html>

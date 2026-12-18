@@ -1,0 +1,58 @@
+:root{background:#f7f4ea;color:#222820;font-family:system-ui,sans-serif;font-synthesis:none;--ink:#222820;--sub:#555d50;--line:#dedbd0;--paper:#fffdf7;--green:#3f6248;--red:#923d2c}
+*{box-sizing:border-box}
+body{margin:0}
+.mast{display:flex;align-items:center;gap:13px;max-width:1390px;margin:auto;padding:19px 38px;border-bottom:1px solid var(--line);font-size:15px;font-weight:700}
+.mast-note{margin-left:auto;font-weight:550;color:var(--sub)}
+.mark{display:flex;gap:4px;align-items:center;transform:rotate(-18deg)}
+.mark i{display:block;background:#668365;width:4px;border-radius:2px;height:15px}
+.mark i:nth-child(2){height:22px}
+.mark i:nth-child(3){height:10px}
+main{max-width:1390px;margin:auto;padding:32px 38px 18px}
+.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:29px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500}
+h1{font-size:clamp(52px,6.1vw,94px);letter-spacing:-.075em;line-height:.93}
+.intro p{margin:13px 0 0;font-size:19px;color:var(--sub)}
+.checks{display:flex;gap:29px;align-items:flex-end;flex-shrink:0}
+.checks div{border-left:1px solid var(--line);padding-left:15px;display:grid;gap:5px}
+.checks strong{font:500 35px/1 Georgia,serif;color:var(--green)}
+.checks span,.journal span{font-size:13px;font-weight:600;color:var(--sub)}
+.presentation{border:1px solid var(--line);border-radius:17px;background:var(--paper);padding:17px 19px 19px}
+.presentation-head{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:14px}
+h2{font-size:34px;letter-spacing:-.044em;line-height:1.05}
+.presentation-head p{margin-top:5px;color:var(--sub);font-size:13px}
+.selectors{display:flex;gap:7px;flex-shrink:0}
+fieldset{margin:0;padding:3px;border:1px solid var(--line);border-radius:9px;display:flex;align-items:center}
+legend{font-size:11px;color:var(--sub);padding:0 4px}
+fieldset label{cursor:pointer;position:relative;font-size:12px;font-weight:650}
+fieldset input{position:absolute;opacity:0;inset:0;pointer-events:none}
+fieldset span{display:block;padding:5px 8px;border-radius:5px}
+fieldset input:checked + span{background:#e5eee1;color:#315438}
+fieldset input:focus-visible + span{outline:2px solid #416b56;outline-offset:2px}
+.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.stage{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.stage header{display:flex;justify-content:space-between;align-items:center;padding:11px 13px;gap:10px}
+.stage h3{font-size:25px;line-height:1;letter-spacing:-.045em}
+.photo{display:block;background:#dbcbad;overflow:hidden;aspect-ratio:1.52}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 53%;display:block}
+.photo:focus-visible{outline:3px solid var(--green);outline-offset:-3px}
+body[data-viewport="mobile"] .photo img{object-position:50% 46%}
+.stage-copy{padding:10px 13px 13px}
+.stage-copy div{display:flex;align-items:center;gap:11px}
+.price{font:600 28px/1 Georgia,serif}
+.stock,.rate{font-size:13px;color:var(--sub);font-weight:600}
+.rate{margin-left:auto;text-align:right}.stage.broken .price{color:var(--red)}
+.stage.restored .price{color:var(--green)}
+.stage-copy p{margin-top:7px;color:var(--sub);font-size:13px;line-height:1.36}
+.journal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:15px}
+.journal div{background:#eeede2;border-radius:9px;display:flex;align-items:center;padding:11px 14px;gap:10px}
+.journal strong{font:500 26px/1 Georgia,serif;flex-shrink:0;color:var(--green)}
+.detail{margin:14px 0 0;padding:10px 14px;border:1px solid var(--line);border-radius:9px;font-size:13px}
+.detail summary{cursor:pointer;font-weight:700}
+.detail p{color:var(--sub);padding:8px 0 4px}
+.table-wrap{overflow:auto}
+table{border-collapse:collapse;text-align:left;width:100%;margin-top:10px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+footer{color:var(--sub);font-size:12px;margin:13px 0 2px}
+@media(max-width:790px){.mast{padding:15px 14px}.mast-note{font-size:11px}.intro{align-items:start;flex-direction:column;gap:18px}.intro p{font-size:15px}.checks strong{font-size:29px}main{padding:23px 13px}.presentation{padding:12px}.presentation-head{align-items:start;flex-direction:column}.stages,.journal{grid-template-columns:1fr}.stage-copy p{font-size:13px}.journal div{padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{scroll-behavior:auto!important}}
