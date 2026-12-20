@@ -1,5 +1,7 @@
 # WooCommerce storefront recovery drill
 
+![WooCommerce recovery repaired 1,024 changes and preserved all three orders in a local store.](evidence/cover.png)
+
 This fictional WooCommerce exercise reproduces an interrupted bulk update that leaves incorrect variation prices, tax, stock and a swapped product photo visible on a storefront. Recovery uses a keyed catalog journal and original image bytes, preserving incoming native orders and the stock reduction from a sale of the affected variation. The offline comparison lets you inspect the same product on two themes at desktop and mobile widths.
 
 [![Verified before, broken and restored WooCommerce storefront](evidence/storefront-recovery.png)](evidence/storefront-recovery.png)
